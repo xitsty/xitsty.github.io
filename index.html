@@ -42,6 +42,29 @@
         border-radius: 5px;
         font-weight: bold;
     }
+
+    .test-link
+    {
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        z-index: 1000;
+        font-size: 12px;
+        opacity: 0.35;
+        transition: opacity 0.2s ease;
+    }
+
+    .test-link:hover
+    {
+        opacity:1;
+    }
+
+    .test-link a {
+        color: #666;
+        text-decoration: none;
+        padding: 4px 6px;
+    }
+
 </style>
 <head>
     <meta charset="UTF-8">
@@ -49,7 +72,7 @@
 </head>
 <body>
 
-<div>
+<div class="test-link">
     <a href="resume.pdf" target="_blank" type="application/pdf">Secret test link for resume</a>
 </div>
 <div class="parentContainer">
